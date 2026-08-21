@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://GruppoSiges.github.io/resources-ml4vhr/sitemap.xml
